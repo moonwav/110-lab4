@@ -82,7 +82,9 @@ class App implements ScreenSwitcher {
 
 			case "result":
 				// Show results with the final score
-				this.resultsController.showResults(screen.score);
+				// Task 5 (localStorage): this.resultsController.showResults(screen.score);
+				// Task 6 (Express server):
+				this.resultsController.showResultsFromServer(screen.score);
 				break;
 		}
 	}
